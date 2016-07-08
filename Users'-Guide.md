@@ -18,7 +18,7 @@ Starting up CalenDear is simple. Just follow these steps:
 
 2.	You can then download CalenDear.exe from the latest release at https://github.com/cs2103jan2016-w15-1j/Calendear/releases
 
-3.	You’re ready to start! Launch CalenDear by double clicking the icon shown on the right. 
+3.	You’re ready to start! Launch CalenDear by double clicking the icon shown on the right.  ![icon](https://drive.google.com/open?id=0B_c3EwcOyXsZa1lPYVRyRndVY2M)
 
  
  
