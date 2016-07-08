@@ -7,7 +7,7 @@ CalenDear is a desktop based task management tool built using Java.
 This guide hopes to bring you up to speed as a collaborator by a top-down approach. Let us first have a brief overview on CalenDear’s architecture before diving deeper into each component’s implementation.
 ###2 - Architecture
 
- 
+
 
 Figure 1: Architecture Diagram for CalenDear
 
@@ -17,6 +17,7 @@ The architecture diagram of CalenDear above provides you with a top-down view of
 * Logic: The main logic of the application. It contains code to parse raw user input into Task object as well as handle all the user input after parsing.
 * Storage: Deals with all IO requirements of CalenDear such as file IO for writing to the text file database and network IO to make calls to Google API for Google Calendar synchronization.
 * Util: Contains all utility functions and objects that will be used throughout the application such as Task object.
+
 ###3 - UI Component
 
 ####3.1 - Purpose
