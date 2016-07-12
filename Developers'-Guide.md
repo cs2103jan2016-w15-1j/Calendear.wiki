@@ -1,5 +1,3 @@
-```notes: need to add new line when using ##### herder```
-
 ##Developer’s Guide
 ###1 - Introduction
 CalenDear is a desktop based task management tool built using Java.
